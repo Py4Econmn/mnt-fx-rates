@@ -4,7 +4,7 @@
 
 Data source:
   * FX_DATA_URL set (env var or Streamlit secret), e.g.
-    https://raw.githubusercontent.com/py4econ/mnt-fx-rates/data/
+    https://raw.githubusercontent.com/Py4Econmn/mnt-fx-rates/data/
     -> read-only; GitHub Actions does the hourly collection.
   * otherwise -> local ./data folder, and this app collects hourly itself.
 """

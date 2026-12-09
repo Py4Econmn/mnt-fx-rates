@@ -35,7 +35,7 @@ Khan Bank is not included because its rate API blocks automated access with a CA
 2. Click **Create app**, then choose this repo, branch `main` and file `app.py`.
 3. Under **Advanced settings → Secrets**, add:
    ```toml
-   FX_DATA_URL = "https://raw.githubusercontent.com/py4econ/mnt-fx-rates/data/"
+   FX_DATA_URL = "https://raw.githubusercontent.com/Py4Econmn/mnt-fx-rates/data/"
    ```
 4. Click **Deploy**.
 
