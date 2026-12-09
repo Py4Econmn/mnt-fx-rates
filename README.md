@@ -31,13 +31,40 @@ Khan Bank is not included because its rate API blocks automated access with a CA
 
 ## Deploy on Streamlit Community Cloud
 
-1. Go to https://share.streamlit.io and sign in with GitHub.
-2. Click **Create app**, then choose this repo, branch `main` and file `app.py`.
-3. Under **Advanced settings → Secrets**, add:
+1. **Sign in.** Go to https://share.streamlit.io and click **Continue with GitHub**. Sign in as **Py4Econmn**, the account that owns the repo, and authorize Streamlit. (If the browser is signed in to another GitHub account, sign out of github.com first or use a private window.)
+2. **New app.** Click **Create app**, then **Yup, I have an app** (deploy from GitHub).
+3. **Form:**
+
+   | Field | Value |
+   |---|---|
+   | Repository | `Py4Econmn/mnt-fx-rates` |
+   | Branch | `main` |
+   | Main file path | `app.py` |
+   | App URL | optional, e.g. `mnt-fx-rates` (gives `mnt-fx-rates.streamlit.app`) |
+
+4. **Advanced settings.** Set Python version to **3.11**. Under **Secrets**, paste:
    ```toml
    FX_DATA_URL = "https://raw.githubusercontent.com/Py4Econmn/mnt-fx-rates/data/"
    ```
-4. Click **Deploy**.
+   Click **Save**.
+5. **Deploy.** The first build takes about 2–5 minutes. When it works, the sidebar says *"Updated hourly by GitHub Actions"* and shows ✅ next to each source.
+
+After deployment:
+- Apps with no visitors go to sleep. The next visitor clicks **"Yes, get this app back up!"** and it wakes in about 30 seconds. Data isn't affected, because GitHub Actions collects it, not the app.
+- Pushing to `main` redeploys the app. The hourly data commits go to the `data` branch, so they don't trigger redeploys.
+- To change the secret later: open the app → **Manage app** (bottom right) or **⋮** → **Settings** → **Secrets**.
+
+Troubleshooting:
+- **Repo not listed, or "Repository not found":** you're signed in to Streamlit with the wrong GitHub account. Sign out of both and sign in as Py4Econmn.
+- **The app shows "Fetch now" instead of "Reload data":** the `FX_DATA_URL` secret is missing or misspelled.
+- **The build fails:** open **Manage app** to see the build log.
+
+## Keeping it running
+
+- `main` must stay the default branch. GitHub runs scheduled workflows only from the default branch.
+- Under Settings → Actions → **Workflow permissions**, keep **Read and write** on, or the workflow can't commit the data.
+- GitHub may pause scheduled workflows after 60 days with no repo activity. If collection stops, re-enable it in the **Actions** tab.
+- When a source breaks, it shows ❌ in the app sidebar and in the **Fetch log** tab, and the other sources keep being saved. Fix that source's function in `sources.py`.
 
 ## Run locally
 
