@@ -24,3 +24,8 @@ fetched_at,source,ok,rows,error
 2026-12-10T07:48:16+00:00,TDB,1,19,
 2026-12-10T07:48:16+00:00,XacBank,1,12,
 2026-12-10T07:48:16+00:00,Mongolbank,1,261033,
+2026-12-10T10:19:42+00:00,Golomt Bank,1,18,
+2026-12-10T10:19:42+00:00,State Bank,1,7,
+2026-12-10T10:19:42+00:00,TDB,1,19,
+2026-12-10T10:19:42+00:00,XacBank,1,12,
+2026-12-10T10:19:42+00:00,Mongolbank,0,0,"ConnectTimeout: HTTPSConnectionPool(host='www.mongolbank.mn', port=443): Max retries exceeded with url: /en/currency-rate-movement/data (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mongolbank.mn', port=443) at 0x7125e8431490>, 'Connection to www.mongolbank.mn timed out. (connect timeout"
