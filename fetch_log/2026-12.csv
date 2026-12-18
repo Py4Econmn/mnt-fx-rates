@@ -114,3 +114,8 @@ fetched_at,source,ok,rows,error
 2026-12-18T14:57:08+00:00,TDB,1,19,
 2026-12-18T14:57:08+00:00,XacBank,0,0,"ReadTimeout: HTTPSConnectionPool(host='xacbank.mn', port=443): Read timed out. (read timeout=30)"
 2026-12-18T14:57:08+00:00,Mongolbank,1,261451,
+2026-12-18T19:40:49+00:00,Golomt Bank,1,18,
+2026-12-18T19:40:49+00:00,State Bank,0,0,ValueError: no rates parsed
+2026-12-18T19:40:49+00:00,TDB,1,19,
+2026-12-18T19:40:49+00:00,XacBank,1,12,
+2026-12-18T19:40:49+00:00,Mongolbank,1,261451,
