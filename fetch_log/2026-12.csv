@@ -104,3 +104,8 @@ fetched_at,source,ok,rows,error
 2026-12-18T01:24:52+00:00,TDB,1,19,
 2026-12-18T01:24:52+00:00,XacBank,0,0,"ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
 2026-12-18T01:24:52+00:00,Mongolbank,1,261337,
+2026-12-18T08:01:53+00:00,Golomt Bank,1,18,
+2026-12-18T08:01:53+00:00,State Bank,0,0,ValueError: no rates parsed
+2026-12-18T08:01:53+00:00,TDB,1,19,
+2026-12-18T08:01:53+00:00,XacBank,1,12,
+2026-12-18T08:01:53+00:00,Mongolbank,1,261337,
