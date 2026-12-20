@@ -159,3 +159,8 @@ fetched_at,source,ok,rows,error
 2026-12-20T07:55:52+00:00,TDB,1,19,
 2026-12-20T07:55:52+00:00,XacBank,1,12,
 2026-12-20T07:55:52+00:00,Mongolbank,1,261451,
+2026-12-20T14:21:59+00:00,Golomt Bank,1,18,
+2026-12-20T14:21:59+00:00,State Bank,1,7,
+2026-12-20T14:21:59+00:00,TDB,1,19,
+2026-12-20T14:21:59+00:00,XacBank,1,12,
+2026-12-20T14:21:59+00:00,Mongolbank,0,0,HTTPError: 502 Server Error: Bad Gateway for url: https://www.mongolbank.mn/en/currency-rate-movement/data
